@@ -1,0 +1,1 @@
+An attempt to create an Online Store in a span of two weeks.
